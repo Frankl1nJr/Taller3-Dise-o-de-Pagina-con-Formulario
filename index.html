@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Tabla</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <!-- Encabezado -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="#">Mi Página Web</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container mt-5 flex-grow-1">
+        <h1 class="text-center mb-4">Ingreso de Datos</h1>
+
+        <!-- Formulario -->
+        <div class="card mb-5 shadow">
+            <div class="card-header bg-success text-white">
+                Formulario
+            </div>
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo" placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="edad" class="form-label">Edad</label>
+                        <input type="number" class="form-control" id="edad" min="1" max="100">
+                    </div>
+                    <div class="mb-3">
+                        <label for="fecha" class="form-label">Fecha de registro</label>
+                        <input type="date" class="form-control" id="fecha">
+                    </div>
+                    <div class="mb-3">
+                        <label for="genero" class="form-label">Género</label>
+                        <select class="form-select" id="genero">
+                            <option selected disabled>Seleccione...</option>
+                            <option value="M">Masculino</option>
+                            <option value="F">Femenino</option>
+                            <option value="O">Otro</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Preferencias</label><br>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="opcion1" value="Deportes">
+                            <label class="form-check-label" for="opcion1">Deportes</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="opcion2" value="Música">
+                            <label class="form-check-label" for="opcion2">Música</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="opcion3" value="Viajes">
+                            <label class="form-check-label" for="opcion3">Viajes</label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Estado civil</label><br>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="estado" id="soltero" value="Soltero">
+                            <label class="form-check-label" for="soltero">Soltero</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="estado" id="casado" value="Casado">
+                            <label class="form-check-label" for="casado">Casado</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success">Guardar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tabla -->
+        <div class="card shadow">
+            <div class="card-header bg-dark text-white">
+                Datos Ingresados
+            </div>
+            <div class="card-body">
+                <table class="table table-striped table-bordered">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Correo</th>
+                            <th>Edad</th>
+                            <th>Fecha</th>
+                            <th>Género</th>
+                            <th>Preferencias</th>
+                            <th>Estado civil</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Aquí se irán agregando las filas con los datos -->
+                        <tr>
+                            <td>Ejemplo</td>
+                            <td>ejemplo@correo.com</td>
+                            <td>25</td>
+                            <td>2025-09-09</td>
+                            <td>Masculino</td>
+                            <td>Deportes, Música</td>
+                            <td>Soltero</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-primary text-white text-center py-3 mt-5">
+        <p class="mb-0">Desarrollado por <strong>Franklin Aguilar</strong> © 2025</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
